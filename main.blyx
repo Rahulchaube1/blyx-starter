@@ -1,0 +1,19 @@
+fn weighted_mean(values: vector, weights: vector) -> f64 {
+    dot(values, weights) / sum(weights)
+}
+
+fn linear_slope(x: vector, y: vector) -> f64 {
+    dot(x, y) / dot(x, x)
+}
+
+fn main() {
+    let readings = [5.0, 7.0, 9.0];
+    let weights = [1.0, 1.0, 2.0];
+    println!(weighted_mean(readings, weights));
+
+    let x = [1.0, 2.0, 3.0, 4.0];
+    let y = [2.0, 4.0, 6.0, 8.0];
+    let slope = linear_slope(x, y);
+    println!(slope);
+    println!(slope * 5.0);
+}
