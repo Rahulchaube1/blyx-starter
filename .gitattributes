@@ -1,0 +1,4 @@
+* text=auto
+*.blyx text eol=lf
+*.expected.txt text eol=lf
+*.toml text eol=lf
