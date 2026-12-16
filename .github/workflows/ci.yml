@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Install Blyx toolchain
-        uses: Rahulchaube1/blyxxxx/actions/setup-blyx@blyx-main
+        uses: Rahulchaube1/setup-blyx@v1
         with:
           version: v0.6.0
 
